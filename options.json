@@ -2,7 +2,7 @@
   "menu": {
     "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
     "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
-    "category-1": "![AngularJS](https://github.com/8tm/device-drama/wiki/device_drama_wiki_logo.png)\n\n{{{subitems}}}\n"
+    "category-1": "![AngularJS](https://github.com/8tm/device-drama/wiki/images/device_drama_wiki_logo.png)\n\n{{{subitems}}}\n"
   },
   "rules": {
     "order": [

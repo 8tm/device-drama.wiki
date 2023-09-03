@@ -1,4 +1,4 @@
-![npm module](https://github.com/8tm/device-drama/wiki/device_drama_wiki_logo.png)
+![npm module](https://github.com/8tm/device-drama/wiki/images/device_drama_wiki_logo.png)
   * [Home](./Home)
   * [Tool](./Tool)
     * [Installation](./Tool____installation)
