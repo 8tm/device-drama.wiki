@@ -1,0 +1,21 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "![AngularJS](https://github.com/8tm/device-drama/wiki/device_drama_wiki_logo.png)\n\n{{{subitems}}}\n"
+  },
+  "rules": {
+    "order": [
+      "Home.md",
+      "Tool.md",
+      "Tool____installation.md",
+      "Tool____usage.md",
+      "Tool____uninstallation.md",
+    ]
+  },
+  "separator": "____",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
