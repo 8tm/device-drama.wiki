@@ -10,11 +10,10 @@
       "Tool.md",
       "Requirements.md",
       "Installation.md",
+      "Usage.md",
       "Personalization.md",
       "Plugins.md",
-      "Tool____installation.md",
-      "Tool____usage.md",
-      "Tool____uninstallation.md",
+      "ScreenShots.md"
     ]
   },
   "separator": "____",
