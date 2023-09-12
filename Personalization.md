@@ -1,3 +1,1 @@
-# Personalization
-
 Work in progress !

@@ -1,5 +1,3 @@
-# Plugins
-
 ## Device-Drama plugins
 
 ### Main devices

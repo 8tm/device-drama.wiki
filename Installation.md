@@ -1,5 +1,3 @@
-# Installation
-
 To install Device-Drama you can use pip or pipx:
 
 Installing Device-Drama using pipx (system-wide but only for your user):
