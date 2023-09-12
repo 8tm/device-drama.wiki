@@ -8,6 +8,10 @@
     "order": [
       "Home.md",
       "Tool.md",
+      "Requirements.md",
+      "Installation.md",
+      "Personalization.md",
+      "Plugins.md",
       "Tool____installation.md",
       "Tool____usage.md",
       "Tool____uninstallation.md",
